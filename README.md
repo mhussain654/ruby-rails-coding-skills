@@ -28,4 +28,8 @@ Download [ruby-rails-api-implementation.zip](ruby-rails-api-implementation.zip).
 - Fix an N+1 in the orders endpoint and verify query growth using the existing RSpec conventions.
 - Implement the PR review findings while preserving the existing API and checking the affected clients.
 
-Use [Ruby Rails Code Review](https://github.com/mhussain654/ruby-rails-code-review-skills) when you want findings and a merge recommendation.
+## Related Rails skills
+
+- [Ruby Rails Code Review](https://github.com/mhussain654/ruby-rails-code-review-skills) — Review a PR, branch, or diff.
+- [Ruby Rails API Architecture](https://github.com/mhussain654/ruby-rails-api-architecture) — Design an API system, its modules, and production controls.
+- [Ruby Rails API Architecture Review](https://github.com/mhussain654/ruby-rails-api-architecture-review) — Audit an API system across infrastructure, authentication, abuse controls, and application structure.
